@@ -1,6 +1,6 @@
 import random
 
-print("A goblin jumps out of the dark!")
+print("A goblin jumps out of the dark")
 goblin_hp = 10
 
 input("Press Enter to attack! ")
